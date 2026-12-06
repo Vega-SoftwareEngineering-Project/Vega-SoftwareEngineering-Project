@@ -1,0 +1,116 @@
+{
+    "exchanges": [
+        {
+            "name": "Kraken",
+            "fee": "0.004",
+            "markets": [
+                {"base": "BTC", "quote": "USD", "url": "https://api.kraken.com/0/public/Ticker?pair=XBTUSD", "bid_path": "/result/XXBTZUSD/b/0", "ask_path": "/result/XXBTZUSD/a/0"},
+                {"base": "ETH", "quote": "USD", "url": "https://api.kraken.com/0/public/Ticker?pair=ETHUSD", "bid_path": "/result/XETHZUSD/b/0", "ask_path": "/result/XETHZUSD/a/0"},
+                {"base": "ETH", "quote": "BTC", "url": "https://api.kraken.com/0/public/Ticker?pair=ETHXBT", "bid_path": "/result/XETHXXBT/b/0", "ask_path": "/result/XETHXXBT/a/0"},
+                {"base": "SOL", "quote": "USD", "url": "https://api.kraken.com/0/public/Ticker?pair=SOLUSD", "bid_path": "/result/SOLUSD/b/0", "ask_path": "/result/SOLUSD/a/0"},
+                {"base": "XRP", "quote": "USD", "url": "https://api.kraken.com/0/public/Ticker?pair=XRPUSD", "bid_path": "/result/XXRPZUSD/b/0", "ask_path": "/result/XXRPZUSD/a/0"},
+                {"base": "LTC", "quote": "USD", "url": "https://api.kraken.com/0/public/Ticker?pair=LTCUSD", "bid_path": "/result/XLTCZUSD/b/0", "ask_path": "/result/XLTCZUSD/a/0"},
+                {"base": "ADA", "quote": "USD", "url": "https://api.kraken.com/0/public/Ticker?pair=ADAUSD", "bid_path": "/result/ADAUSD/b/0", "ask_path": "/result/ADAUSD/a/0"},
+                {"base": "DOGE", "quote": "USD", "url": "https://api.kraken.com/0/public/Ticker?pair=DOGEUSD", "bid_path": "/result/XDGUSD/b/0", "ask_path": "/result/XDGUSD/a/0"},
+                {"base": "DOT", "quote": "USD", "url": "https://api.kraken.com/0/public/Ticker?pair=DOTUSD", "bid_path": "/result/DOTUSD/b/0", "ask_path": "/result/DOTUSD/a/0"},
+                {"base": "BCH", "quote": "USD", "url": "https://api.kraken.com/0/public/Ticker?pair=BCHUSD", "bid_path": "/result/BCHUSD/b/0", "ask_path": "/result/BCHUSD/a/0"}
+            ]
+        },
+        {
+            "name": "Coinbase",
+            "fee": "0.006",
+            "markets": [
+                {"base": "BTC", "quote": "USD", "url": "https://api.exchange.coinbase.com/products/BTC-USD/ticker", "bid_path": "/bid", "ask_path": "/ask"},
+                {"base": "ETH", "quote": "USD", "url": "https://api.exchange.coinbase.com/products/ETH-USD/ticker", "bid_path": "/bid", "ask_path": "/ask"},
+                {"base": "ETH", "quote": "BTC", "url": "https://api.exchange.coinbase.com/products/ETH-BTC/ticker", "bid_path": "/bid", "ask_path": "/ask"},
+                {"base": "SOL", "quote": "USD", "url": "https://api.exchange.coinbase.com/products/SOL-USD/ticker", "bid_path": "/bid", "ask_path": "/ask"},
+                {"base": "XRP", "quote": "USD", "url": "https://api.exchange.coinbase.com/products/XRP-USD/ticker", "bid_path": "/bid", "ask_path": "/ask"},
+                {"base": "LTC", "quote": "USD", "url": "https://api.exchange.coinbase.com/products/LTC-USD/ticker", "bid_path": "/bid", "ask_path": "/ask"},
+                {"base": "ADA", "quote": "USD", "url": "https://api.exchange.coinbase.com/products/ADA-USD/ticker", "bid_path": "/bid", "ask_path": "/ask"},
+                {"base": "DOGE", "quote": "USD", "url": "https://api.exchange.coinbase.com/products/DOGE-USD/ticker", "bid_path": "/bid", "ask_path": "/ask"},
+                {"base": "DOT", "quote": "USD", "url": "https://api.exchange.coinbase.com/products/DOT-USD/ticker", "bid_path": "/bid", "ask_path": "/ask"},
+                {"base": "BCH", "quote": "USD", "url": "https://api.exchange.coinbase.com/products/BCH-USD/ticker", "bid_path": "/bid", "ask_path": "/ask"}
+            ]
+        },
+        {
+            "name": "BinanceUS",
+            "fee": "0.001",
+            "markets": [
+                {"base": "BTC", "quote": "USD", "url": "https://api.binance.us/api/v3/ticker/bookTicker?symbol=BTCUSD", "bid_path": "/bidPrice", "ask_path": "/askPrice"},
+                {"base": "ADA", "quote": "USD", "url": "https://api.binance.us/api/v3/ticker/bookTicker?symbol=ADAUSD", "bid_path": "/bidPrice", "ask_path": "/askPrice"},
+                {"base": "DOGE", "quote": "USD", "url": "https://api.binance.us/api/v3/ticker/bookTicker?symbol=DOGEUSD", "bid_path": "/bidPrice", "ask_path": "/askPrice"},
+                {"base": "DOT", "quote": "USD", "url": "https://api.binance.us/api/v3/ticker/bookTicker?symbol=DOTUSD", "bid_path": "/bidPrice", "ask_path": "/askPrice"},
+                {"base": "BCH", "quote": "USD", "url": "https://api.binance.us/api/v3/ticker/bookTicker?symbol=BCHUSD", "bid_path": "/bidPrice", "ask_path": "/askPrice"}
+            ]
+        },
+        {
+            "name": "Gemini",
+            "fee": "0.001",
+            "markets": [
+                {"base": "BTC", "quote": "USD", "url": "https://api.gemini.com/v1/pubticker/btcusd", "bid_path": "/bid", "ask_path": "/ask"},
+                {"base": "DOGE", "quote": "USD", "url": "https://api.gemini.com/v1/pubticker/dogeusd", "bid_path": "/bid", "ask_path": "/ask"},
+                {"base": "DOT", "quote": "USD", "url": "https://api.gemini.com/v1/pubticker/dotusd", "bid_path": "/bid", "ask_path": "/ask"},
+                {"base": "BCH", "quote": "USD", "url": "https://api.gemini.com/v1/pubticker/bchusd", "bid_path": "/bid", "ask_path": "/ask"}
+            ]
+        },
+        {
+            "name": "Bybit",
+            "fee": "0.001",
+            "markets": [
+                {"base": "BTC", "quote": "USDT", "url": "https://api.bybit.com/v5/market/tickers?category=spot&symbol=BTCUSDT", "bid_path": "/result/list/0/bid1Price", "ask_path": "/result/list/0/ask1Price"},
+                {"base": "ADA", "quote": "USDT", "url": "https://api.bybit.com/v5/market/tickers?category=spot&symbol=ADAUSDT", "bid_path": "/result/list/0/bid1Price", "ask_path": "/result/list/0/ask1Price"},
+                {"base": "DOGE", "quote": "USDT", "url": "https://api.bybit.com/v5/market/tickers?category=spot&symbol=DOGEUSDT", "bid_path": "/result/list/0/bid1Price", "ask_path": "/result/list/0/ask1Price"},
+                {"base": "DOT", "quote": "USDT", "url": "https://api.bybit.com/v5/market/tickers?category=spot&symbol=DOTUSDT", "bid_path": "/result/list/0/bid1Price", "ask_path": "/result/list/0/ask1Price"},
+                {"base": "BCH", "quote": "USDT", "url": "https://api.bybit.com/v5/market/tickers?category=spot&symbol=BCHUSDT", "bid_path": "/result/list/0/bid1Price", "ask_path": "/result/list/0/ask1Price"}
+            ]
+        },
+        {
+            "name": "OKX",
+            "fee": "0.001",
+            "markets": [
+                {"base": "BTC", "quote": "USDT", "url": "https://www.okx.com/api/v5/market/ticker?instId=BTC-USDT", "bid_path": "/data/0/bidPx", "ask_path": "/data/0/askPx"},
+                {"base": "ADA", "quote": "USDT", "url": "https://www.okx.com/api/v5/market/ticker?instId=ADA-USDT", "bid_path": "/data/0/bidPx", "ask_path": "/data/0/askPx"},
+                {"base": "DOGE", "quote": "USDT", "url": "https://www.okx.com/api/v5/market/ticker?instId=DOGE-USDT", "bid_path": "/data/0/bidPx", "ask_path": "/data/0/askPx"},
+                {"base": "DOT", "quote": "USDT", "url": "https://www.okx.com/api/v5/market/ticker?instId=DOT-USDT", "bid_path": "/data/0/bidPx", "ask_path": "/data/0/askPx"},
+                {"base": "BCH", "quote": "USDT", "url": "https://www.okx.com/api/v5/market/ticker?instId=BCH-USDT", "bid_path": "/data/0/bidPx", "ask_path": "/data/0/askPx"}
+            ]
+        },
+        {
+            "name": "KuCoin",
+            "fee": "0.001",
+            "markets": [
+                {"base": "BTC", "quote": "USDT", "url": "https://api.kucoin.com/api/v1/market/orderbook/level1?symbol=BTC-USDT", "bid_path": "/data/bestBid", "ask_path": "/data/bestAsk"},
+                {"base": "ADA", "quote": "USDT", "url": "https://api.kucoin.com/api/v1/market/orderbook/level1?symbol=ADA-USDT", "bid_path": "/data/bestBid", "ask_path": "/data/bestAsk"},
+                {"base": "DOGE", "quote": "USDT", "url": "https://api.kucoin.com/api/v1/market/orderbook/level1?symbol=DOGE-USDT", "bid_path": "/data/bestBid", "ask_path": "/data/bestAsk"},
+                {"base": "DOT", "quote": "USDT", "url": "https://api.kucoin.com/api/v1/market/orderbook/level1?symbol=DOT-USDT", "bid_path": "/data/bestBid", "ask_path": "/data/bestAsk"},
+                {"base": "BCH", "quote": "USDT", "url": "https://api.kucoin.com/api/v1/market/orderbook/level1?symbol=BCH-USDT", "bid_path": "/data/bestBid", "ask_path": "/data/bestAsk"}
+            ]
+        }
+    ],
+    "transfers": [
+    {
+        "from_exchange": "Kraken",
+        "to_exchange": "Coinbase",
+        "currency": "BTC",
+        "fee": "0.001"
+    },
+    {
+        "from_exchange": "Coinbase",
+        "to_exchange": "Kraken",
+        "currency": "BTC",
+        "fee": "0.001"
+    },
+    {
+        "from_exchange": "Kraken",
+        "to_exchange": "Coinbase",
+        "currency": "USD",
+        "fee": "0"
+    },
+    {
+        "from_exchange": "Coinbase",
+        "to_exchange": "Kraken",
+        "currency": "USD",
+        "fee": "0"
+    }
+    ]
+}
