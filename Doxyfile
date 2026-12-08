@@ -1,5 +1,5 @@
-PROJECT_NAME           = "Sample C++ Project"
-PROJECT_BRIEF          = "A small C++17 project with tests and benchmark"
+PROJECT_NAME           = "Currency Arbitrage"
+PROJECT_BRIEF          = "C++17 Bellman-Ford arbitrage detection"
 
 OUTPUT_DIRECTORY       = docs
 CREATE_SUBDIRS         = NO
