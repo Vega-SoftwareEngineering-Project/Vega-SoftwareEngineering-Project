@@ -261,8 +261,8 @@ LiveSnapshot fetch_live_snapshot(const LiveConfig& config, const HttpGet& get)
         } catch (const std::exception& error) {
             throw std::runtime_error(exchange.exchange + ": " + error.what());
         }
-        if (std::chrono::steady_clock::now() - started > std::chrono::seconds(30)) {
-            throw std::runtime_error("Quote collection exceeded 30 seconds; discard this snapshot and retry");
+        if (std::chrono::steady_clock::now() - started > std::chrono::seconds(120)) {
+            throw std::runtime_error("Quote collection exceeded 120 seconds; discard this snapshot and retry");
         }
     }
     snapshot.operations.insert(snapshot.operations.end(), config.transfers.begin(), config.transfers.end());
